@@ -13,7 +13,7 @@ A small practice repository for learning Git and GitHub. I use it to try branche
 
 ## Installation
 
-This project does not need a package manager. Clone the repository and open the HTML file:
+This project does not need a package manager. Clone the repository:
 
 ```bash
 git clone https://github.com/medtahabakri/hello-world.git
@@ -22,7 +22,7 @@ cd hello-world
 
 ## Usage
 
-Open `index.html` in a web browser to see the page. To check the repository state, run:
+Open `index.md` on GitHub or visit the live site at https://medtahabakri.github.io/hello-world/. To check the repository state, run:
 
 ```bash
 git status
@@ -33,8 +33,9 @@ git status
 | File | Purpose |
 | --- | --- |
 | `README.md` | Project documentation |
-| `index.html` | Small example page |
+| `index.md` | GitHub Pages home page |
 | `LICENSE` | MIT license |
+| `_config.yml` | GitHub Pages settings |
 
 ## Contributing
 
