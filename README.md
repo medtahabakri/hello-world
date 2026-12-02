@@ -20,3 +20,11 @@ You can read more in the [GitHub Docs](https://docs.github.com/en/get-started).
 ## Project description
 
 This repository is a small practice project for learning Git and GitHub.
+
+## Usage
+
+Open `index.html` in a web browser to see the page.
+
+```bash
+git status
+```
